@@ -1,0 +1,75 @@
+Name: Raghad Matar
+Date: 25/8/2025
+
+After i run the 3 models i got these results:
+
+Result for CNN model architecture: vgg 
+
+
+Number of images: 40
+
+Number of dog images: 30
+
+Number of not dog images: 10
+
+pct_match : 87.50%
+pct_correct_dogs : 100.00%
+pct_correct_breed : 93.33%
+pct_correct_notdogs : 100.00%
+
+INCORRECT Dog Breed Assignment:
+Real:             great pyrenees   Classifier:                         kuvasz
+Real:                     beagle   Classifier:  walker hound, walker foxhound
+
+** Total Elapsed Runtime: 0:0:20
+
+-----------------------------
+-----------------------------
+Result for CNN model architecture: alexnet 
+
+
+Number of images: 40
+
+Number of dog images: 30
+
+Number of not dog images: 10
+
+pct_match : 75.00%
+pct_correct_dogs : 100.00%
+pct_correct_breed : 80.00%
+pct_correct_notdogs : 100.00%
+
+INCORRECT Dog Breed Assignment:
+Real:             boston terrier   Classifier:                        basenji
+Real:             great pyrenees   Classifier:                         kuvasz
+Real:           golden retriever   Classifier:           afghan hound, afghan
+Real:                     beagle   Classifier:               english foxhound
+Real:           golden retriever   Classifier:                tibetan mastiff
+Real:                     beagle   Classifier:  walker hound, walker foxhound
+
+** Total Elapsed Runtime: 0:0:3
+
+---------------------------------
+---------------------------------
+Result for CNN model architecture: resnet 
+
+
+Number of images: 40
+
+Number of dog images: 30
+
+Number of not dog images: 10
+
+pct_match : 82.50%
+pct_correct_dogs : 100.00%
+pct_correct_breed : 90.00%
+pct_correct_notdogs : 90.00%
+Pet label                        cat  Classifier label   norwegian elkhound, elkhound
+
+INCORRECT Dog Breed Assignment:
+Real:             great pyrenees   Classifier:                         kuvasz
+Real:           golden retriever   Classifier:                       leonberg
+Real:                     beagle   Classifier:  walker hound, walker foxhound
+
+** Total Elapsed Runtime: 0:0:5
+
